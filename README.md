@@ -1,10 +1,10 @@
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=18&duration=2800&pause=900&color=48C9B0&center=true&vCenter=true&width=620&lines=Backend+Engineer;Building+reliable+systems;Learning+and+shipping+every+day" alt="Animated introduction" />
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=18&duration=2400&pause=700&color=FF4FD8&center=true&vCenter=true&width=650&lines=Backend+Engineer;Systems+with+purpose;From+idea+to+useful+software" alt="Animated introduction" />
 
 # Aman Sharma
 
-### `backend.engineer` — building reliable systems for real-world work.
+### Building useful systems with a little color and a lot of care.
 
 [![GitHub](https://img.shields.io/badge/GitHub-89Aman-181717?style=flat-square&logo=github)](https://github.com/89Aman)
 [![Website](https://img.shields.io/badge/Website-amanworks.runs--on.dev-111827?style=flat-square&logo=googlechrome&logoColor=white)](https://amanworks.runs-on.dev)
@@ -15,7 +15,7 @@
 
 ---
 
-## Runtime notes
+## The idea behind the work
 
 ```text
 ROLE       Backend Engineer
@@ -24,9 +24,9 @@ FOCUS      Backend systems · useful tools · open source
 COMMUNITY  Mozilla Common Voice contributor
 ```
 
-I’m interested in the systems behind useful products: how they coordinate people, move information, and keep working when conditions are less than ideal.
+I’m a backend engineer from **Raipur, India**. I like turning complex workflows into dependable software, especially when it helps people coordinate and get things done.
 
-## Service toolkit
+## Creative toolkit
 
 **Languages**
 
@@ -40,7 +40,7 @@ I’m interested in the systems behind useful products: how they coordinate peop
 
 `PostgreSQL` `Redis` `Google Cloud` `Docker` `Git`
 
-## Reliable work
+## Selected work
 
 <details open>
 <summary><b>01 / Sahaay</b> — coordination that works offline</summary>
