@@ -1,14 +1,62 @@
-<h1 align="center">Hi 👋, I'm Aman Sharma</h1>
-<h3 align="center">A Backend Engineer</h3>
+<div align="center">
 
-- Working on **Backend Technologies**
+<sub>BACKEND ENGINEERING · RAIPUR, INDIA</sub>
 
-- 📫 Reach me @ **aman@noventra.org.in**
+# Aman Sharma
 
-- ⚡ Contributing To Mozilla Common Voice
+### Building reliable systems for real-world work.
 
-# 💻 Tech Stack:
-![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) 
-![Google Cloud](https://img.shields.io/badge/GoogleCloud-%234285F4.svg?style=for-the-badge&logo=google-cloud&logoColor=white) ![DjangoREST](https://img.shields.io/badge/DJANGO-REST-ff1709?style=for-the-badge&logo=django&logoColor=white&color=ff1709&labelColor=gray) ![Flask](https://img.shields.io/badge/flask-%23000.svg?style=for-the-badge&logo=flask&logoColor=white) ![FastAPI](https://img.shields.io/badge/FastAPI-005571?style=for-the-badge&logo=fastapi) ![Postgres](https://img.shields.io/badge/postgres-%23316192.svg?style=for-the-badge&logo=postgresql&logoColor=white) ![Redis](https://img.shields.io/badge/redis-%23DD0031.svg?style=for-the-badge&logo=redis&logoColor=white) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white)![Docker](https://img.shields.io/badge/docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white)
+[![GitHub](https://img.shields.io/badge/GitHub-89Aman-181717?style=flat-square&logo=github)](https://github.com/89Aman)
+[![Website](https://img.shields.io/badge/Website-amanworks.runs--on.dev-111827?style=flat-square&logo=googlechrome&logoColor=white)](https://amanworks.runs-on.dev)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/sharmaaman26/)
+[![Email](https://img.shields.io/badge/Email-Say%20hello-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:aman@noventra.org.in)
 
+</div>
 
+---
+
+## Runtime notes
+
+```text
+ROLE       Backend Engineer
+BASED IN   Raipur, India
+FOCUS      Backend systems · useful tools · open source
+COMMUNITY  Mozilla Common Voice contributor
+```
+
+I’m interested in the systems behind useful products: how they coordinate people, move information, and keep working when conditions are less than ideal.
+
+## Service toolkit
+
+**Languages**
+
+`Python` `TypeScript`
+
+**Backend**
+
+`Django REST` `Flask` `FastAPI`
+
+**Data and infrastructure**
+
+`PostgreSQL` `Redis` `Google Cloud` `Docker` `Git`
+
+## Reliable work
+
+| Project | What it does |
+| --- | --- |
+| [Sahaay](https://github.com/89Aman/Smart-Resource-Allocation) | An offline-capable coordination platform for field workers, volunteers, and NGO administrators. |
+| [AgentTrustLedger](https://github.com/89Aman/AgentTrustLedger) | Explores escrow and reputation for transactions between autonomous agents. |
+| [Elojudge](https://github.com/89Aman/Elojudge) | An explainable feedback-prioritization engine built for a Codenicely hackathon. |
+
+## Open a channel
+
+- [Website](https://amanworks.runs-on.dev)
+- [LinkedIn](https://www.linkedin.com/in/sharmaaman26/)
+- [ORCID](https://orcid.org/0009-0007-8487-3392)
+- [Email](mailto:aman@noventra.org.in)
+
+<div align="center">
+
+<sub>Thanks for stopping by. Explore the repositories for more.</sub>
+
+</div>
