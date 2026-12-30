@@ -1,10 +1,10 @@
 <div align="center">
 
-<sub>BACKEND ENGINEERING · RAIPUR, INDIA</sub>
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=18&duration=2800&pause=900&color=48C9B0&center=true&vCenter=true&width=620&lines=Backend+Engineer;Building+reliable+systems;Learning+and+shipping+every+day" alt="Animated introduction" />
 
 # Aman Sharma
 
-### Building reliable systems for real-world work.
+### `backend.engineer` — building reliable systems for real-world work.
 
 [![GitHub](https://img.shields.io/badge/GitHub-89Aman-181717?style=flat-square&logo=github)](https://github.com/89Aman)
 [![Website](https://img.shields.io/badge/Website-amanworks.runs--on.dev-111827?style=flat-square&logo=googlechrome&logoColor=white)](https://amanworks.runs-on.dev)
@@ -42,11 +42,37 @@ I’m interested in the systems behind useful products: how they coordinate peop
 
 ## Reliable work
 
-| Project | What it does |
-| --- | --- |
-| [Sahaay](https://github.com/89Aman/Smart-Resource-Allocation) | An offline-capable coordination platform for field workers, volunteers, and NGO administrators. |
-| [AgentTrustLedger](https://github.com/89Aman/AgentTrustLedger) | Explores escrow and reputation for transactions between autonomous agents. |
-| [Elojudge](https://github.com/89Aman/Elojudge) | An explainable feedback-prioritization engine built for a Codenicely hackathon. |
+<details open>
+<summary><b>01 / Sahaay</b> — coordination that works offline</summary>
+<br />
+An offline-capable platform connecting field workers, volunteers, and NGO administrators.
+<br /><br />
+<a href="https://github.com/89Aman/Smart-Resource-Allocation">Explore the project →</a>
+</details>
+
+<details>
+<summary><b>02 / AgentTrustLedger</b> — trust for autonomous agents</summary>
+<br />
+Exploring escrow and reputation for transactions between agents.
+<br /><br />
+<a href="https://github.com/89Aman/AgentTrustLedger">Explore the project →</a>
+</details>
+
+<details>
+<summary><b>03 / Elojudge</b> — explainable feedback prioritization</summary>
+<br />
+A feedback-prioritization engine built for a Codenicely hackathon.
+<br /><br />
+<a href="https://github.com/89Aman/Elojudge">Explore the project →</a>
+</details>
+
+## Contribution trail
+
+<div align="center">
+
+<img src="https://raw.githubusercontent.com/89Aman/89Aman/output/github-contribution-grid-snake-dark.svg" alt="Animated contribution graph" />
+
+</div>
 
 ## Open a channel
 
